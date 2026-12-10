@@ -1,5 +1,10 @@
-## Hi there 👋
+# Hey, ich bin Josh 👋
 
+**Softwareentwickler aus dem Schwarzwald.**
+
+🌐 [hey.joshkalb.com](https://hey.joshkalb.com)
+✉️ [info@joshkalb.com](mailto:info@joshkalb.com)
+📸 [Scroop](https://scroop.app/3ev3tcspzo0htke)
 <!--
 **KalbJosh/KalbJosh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
