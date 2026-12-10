@@ -1,4 +1,4 @@
-# Hey, ich bin Josh 👋
+# Hey, ich bin Joshua👋
 
 **Softwareentwickler aus dem Schwarzwald.**
 
